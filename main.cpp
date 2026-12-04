@@ -15,7 +15,7 @@
 using namespace std;
 
 int getInt(const string& prompt) {
-    int x;
+    int x = 0;
     while (true) {
         cout << prompt;
         if (cin >> x) {
@@ -67,7 +67,7 @@ void task1() {
     cout << "Мы прочитаем числа из текстового файла и выведем их на экран\n";
     cout << "в том же порядке, в котором они записаны в файле.\n\n";
 
-    string filename;
+    string filename = " ";
     cout << "Введите имя файла (например, numbers.txt): ";
     getline(cin, filename);
     if (filename.empty()) {
