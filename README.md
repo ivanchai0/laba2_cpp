@@ -1,4 +1,4 @@
-<img width="548" height="557" alt="изображение" src="https://github.com/user-attachments/assets/bdbc98d9-f682-4eba-9298-5152d66a32b4" /># laba2_cpp
+# laba2_cpp
 # Иванова Александра ПР-1 ЛА-1 2025 Лабораторная №2
 
 # Задание 1
